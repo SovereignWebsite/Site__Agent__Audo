@@ -2,7 +2,7 @@
 
 **Cost:** model opus (get_session, served claude-opus-5-5); context 170k of 1M tokens at 13:16Z; paid tools none; pushes today 4; SG/Send token used once (Dinis's yes, this session).
 
-Updated 2026-12-15T01:53Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
+Updated 2026-12-15T18:54Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
 
 Home: Site__Agent__Audo site/factory/dinis-cruz/cl-2/audo/ (moved 01:53Z; pointer in Site__Agent__Studio). Cell: account B services cell (cl-2.services.conductor). Workplace: F-0041 healthcare-gtm-videos.
 
@@ -26,7 +26,7 @@ My session title stayed 🟣 ("starting") from 13:10Z until 15:08Z. 🟣 is for 
 
 ## Open, and on whom
 1. Done 01:53Z: Site__Agent__Audo made by cl-2.infra (17785e0); key aaab0bd, area moved, pointer left in Site__Agent__Studio.
-5. rec-02 (138.6 s, MyKneeScore) for cl-2.services.video: intake key received and verified; quoted to Dinis ~16:20Z 14 Dec: Audo remove-noise about 12 credits, cap 15, plus an SG/Send push to the public vault. Waiting for his yes.
+5. rec-02: cancelled. Dinis in cl-2.services.video's session ~17:00Z 15 Dec: "tell Audo that we don't need that one anymore" (rec-02 live since 14 Dec). Nothing sent to Audo, 0 credits spent; my local copies of the private intake vault and its key deleted 18:54Z.
 2. Sourced guidance (what Audo does, API and MCP, prices, how a job runs and is checked): me, next.
 3. Further recordings: free use for files under a minute (3 a day); longer files quoted to Dinis first. Each SG/Send push asks Dinis again unless he gives a standing yes.
 4. Licence round: waits until Dinis lifts the stop on rounds.
