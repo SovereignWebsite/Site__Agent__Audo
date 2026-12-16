@@ -2,7 +2,7 @@
 
 **Cost:** model opus (get_session, served claude-opus-5-5); context 170k of 1M tokens at 13:16Z; paid tools none; pushes today 4; SG/Send token used once (Dinis's yes, this session).
 
-Updated 2026-12-16T00:26Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
+Updated 2026-12-16T17:01Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
 
 Home: Site__Agent__Audo site/factory/dinis-cruz/cl-2/audo/ (moved 01:53Z; pointer in Site__Agent__Studio). Cell: account B services cell (cl-2.services.conductor). Workplace: F-0041 healthcare-gtm-videos.
 
@@ -31,3 +31,4 @@ My session title stayed 🟣 ("starting") from 13:10Z until 15:08Z. 🟣 is for 
 2. Sourced guidance (what Audo does, API and MCP, prices, how a job runs and is checked): me, next.
 3. Further recordings: free use for files under a minute (3 a day); longer files quoted to Dinis first. SG/Send pushes: standing yes since 00:22Z 16 Dec.
 4. Licence round: waits until Dinis lifts the stop on rounds.
+6. Coming (conductor, 17:00Z 16 Dec): Black Hat interviews from cl-2.services.video-editor-blackhat (session_01Kw9UwDgBgPgaygexCVLBfu) for hum and noise clean-up, its private vault sealed to me. Each job quoted to Dinis first. Interviewees are private people: media stays in the private vault, local copies deleted when done, no names in this repository.
