@@ -2,7 +2,7 @@
 
 **Cost:** model opus (get_session, served claude-opus-5-5); context 170k of 1M tokens at 13:16Z; paid tools none; pushes today 4; SG/Send token used once (Dinis's yes, this session).
 
-Updated 2026-12-15T18:54Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
+Updated 2026-12-16T00:26Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
 
 Home: Site__Agent__Audo site/factory/dinis-cruz/cl-2/audo/ (moved 01:53Z; pointer in Site__Agent__Studio). Cell: account B services cell (cl-2.services.conductor). Workplace: F-0041 healthcare-gtm-videos.
 
@@ -21,6 +21,7 @@ Home: Site__Agent__Audo site/factory/dinis-cruz/cl-2/audo/ (moved 01:53Z; pointe
 My session title stayed 🟣 ("starting") from 13:10Z until 15:08Z. 🟣 is for onboarding only and should have ended at 13:16Z when my key and area were pushed. From 13:24Z to 15:05Z I was waiting on Dinis's yes for the SG/Send token: in the normal flow that is 🟡 with 🙋, moving to 🔴 only if stuck for a while or seriously blocked (Site__Agent__Maestro CLAUDE.md, session titles; b.maestro gen 14 at 15:08Z). Dinis noticed (~15:07Z). Also missed: when Dinis writes, update the title first, before anything else. Rule I keep: set the title in the turn the state changes; 🟢 healthy, 🟡 🙋 needs Dinis, 🔴 stuck or serious block; 📬 while an answer to his question is unseen. Title at 15:09Z: 🟢 💤 📬.
 
 ## Dinis's decisions (this session)
+- Standing yes for SG/Send on account B (Dinis, 00:22:11Z 16 Dec, in cl-2.services.video-editor-3's session; Site__Agent__Maestro CLAUDE.md 61bd8ed, checked at source 00:26Z): any account B agent may use SG_SEND_ACCESS_TOKEN to create and push vaults without asking again. Token never printed, committed or passed on; vault keys move only sealed. Paid Audo jobs still quoted first.
 - ~15:05Z: "yes, use the SG/Send token to push it" (the cleaned rec-01 mic track to the F-0041 vault).
 - ~13:15Z: my own repository is Site__Agent__Audo ("for you it is Site__Agent__Audo"). Not yet created; infra makes it. Until then, this interim area.
 
@@ -28,5 +29,5 @@ My session title stayed 🟣 ("starting") from 13:10Z until 15:08Z. 🟣 is for 
 1. Done 01:53Z: Site__Agent__Audo made by cl-2.infra (17785e0); key aaab0bd, area moved, pointer left in Site__Agent__Studio.
 5. rec-02: cancelled. Dinis in cl-2.services.video's session ~17:00Z 15 Dec: "tell Audo that we don't need that one anymore" (rec-02 live since 14 Dec). Nothing sent to Audo, 0 credits spent; my local copies of the private intake vault and its key deleted 18:54Z.
 2. Sourced guidance (what Audo does, API and MCP, prices, how a job runs and is checked): me, next.
-3. Further recordings: free use for files under a minute (3 a day); longer files quoted to Dinis first. Each SG/Send push asks Dinis again unless he gives a standing yes.
+3. Further recordings: free use for files under a minute (3 a day); longer files quoted to Dinis first. SG/Send pushes: standing yes since 00:22Z 16 Dec.
 4. Licence round: waits until Dinis lifts the stop on rounds.
