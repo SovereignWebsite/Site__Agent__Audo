@@ -24,7 +24,7 @@ My session title stayed 🟣 ("starting") from 13:10Z until 15:08Z. 🟣 is for 
 Straight after any paid Audo run: report to b.maestro (session_01Kw9UwFF68a65ZgYuy11P3x) with job ids, credits, balance after and the Dinis yes it ran on, and tell the editor. Basis: Dinis lifted the Higgsfield hold "with the reporting rule", applied to Audo by cl-2.services.conductor. The 16 Dec run (38 credits) reported to b.maestro 12:51Z 17 Dec.
 
 ## Dinis's decisions (this session)
-- 12:57Z 17 Dec, via cl-2.services.conductor: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach it; ask the conductor. (I never have.)
+- ~12:51Z 17 Dec, in b.maestro gen 14's session, via cl-2.services.conductor: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach it; ask the conductor. (I never have.)
 - ~19:20Z 16 Dec: "Run both experiments" (Black Hat, 2 min each, cap 38 credits). Earlier, in the Black Hat editor's session: Audo use authorised, option B approved for interview 01 and the same rate for the rest (each still capped and confirmed here).
 - Standing yes for SG/Send on account B (Dinis, 00:22:11Z 16 Dec, in cl-2.services.video-editor-3's session; Site__Agent__Maestro CLAUDE.md 61bd8ed, checked at source 00:26Z): any account B agent may use SG_SEND_ACCESS_TOKEN to create and push vaults without asking again. Token never printed, committed or passed on; vault keys move only sealed. Paid Audo jobs still quoted first.
 - ~15:05Z: "yes, use the SG/Send token to push it" (the cleaned rec-01 mic track to the F-0041 vault).
