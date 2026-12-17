@@ -2,7 +2,7 @@
 
 **Cost:** model opus (get_session, served claude-opus-5-5); context 170k of 1M tokens at 13:16Z; paid tools Audo 38 credits (16 Dec, Black Hat experiments); pushes today 4; SG/Send token used once (Dinis's yes, this session).
 
-Updated 2026-12-17T12:51Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
+Updated 2026-12-17T12:53Z. Generation 1 (https://claude.ai/code/session_01Kw9UwDRWdScmBMpmAtEpzV). State: 🟢 rec-01 mic cleaned and delivered to the F-0041 vault; waiting for Dinis.
 
 Home: Site__Agent__Audo site/factory/dinis-cruz/cl-2/audo/ (moved 01:53Z; pointer in Site__Agent__Studio). Cell: account B services cell (cl-2.services.conductor). Workplace: F-0041 healthcare-gtm-videos.
 
@@ -24,6 +24,7 @@ My session title stayed 🟣 ("starting") from 13:10Z until 15:08Z. 🟣 is for 
 Straight after any paid Audo run: report to b.maestro (session_01Kw9UwFF68a65ZgYuy11P3x) with job ids, credits, balance after and the Dinis yes it ran on, and tell the editor. Basis: Dinis lifted the Higgsfield hold "with the reporting rule", applied to Audo by cl-2.services.conductor. The 16 Dec run (38 credits) reported to b.maestro 12:51Z 17 Dec.
 
 ## Dinis's decisions (this session)
+- 12:57Z 17 Dec, via cl-2.services.conductor: "yes you should never access SovereignWebsite/Site__Factory that is only for the infra agent". Never read, clone or attach it; ask the conductor. (I never have.)
 - ~19:20Z 16 Dec: "Run both experiments" (Black Hat, 2 min each, cap 38 credits). Earlier, in the Black Hat editor's session: Audo use authorised, option B approved for interview 01 and the same rate for the rest (each still capped and confirmed here).
 - Standing yes for SG/Send on account B (Dinis, 00:22:11Z 16 Dec, in cl-2.services.video-editor-3's session; Site__Agent__Maestro CLAUDE.md 61bd8ed, checked at source 00:26Z): any account B agent may use SG_SEND_ACCESS_TOKEN to create and push vaults without asking again. Token never printed, committed or passed on; vault keys move only sealed. Paid Audo jobs still quoted first.
 - ~15:05Z: "yes, use the SG/Send token to push it" (the cleaned rec-01 mic track to the F-0041 vault).
